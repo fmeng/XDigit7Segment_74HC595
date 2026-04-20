@@ -1,0 +1,109 @@
+BasedOnStyle: LLVM
+
+# ---- 语言和基础格式 ----
+Language: Cpp
+Standard: c++11
+
+IndentWidth: 4
+TabWidth: 4
+UseTab: Never
+
+ColumnLimit: 120
+ContinuationIndentWidth: 4
+
+# 保持注释的可读性，但不要自动重新排版长注释
+ReflowComments: Never
+
+# 自动排序 include
+SortIncludes: true
+IncludeBlocks: Regroup
+
+# include 排序优先级
+IncludeCategories:
+  - Regex: '^"'
+    Priority: 1
+  - Regex: '^<Arduino'
+    Priority: 2
+  - Regex: '^<.*>'
+    Priority: 3
+
+# ---- 大括号 / 换行规则 ----
+BreakBeforeBraces: Attach
+BraceWrapping:
+  AfterClass: false
+  AfterControlStatement: false
+  AfterEnum: false
+  AfterFunction: false
+  AfterNamespace: false
+  AfterStruct: false
+  AfterUnion: false
+  BeforeCatch: false
+  BeforeElse: false
+  IndentBraces: false
+  SplitEmptyFunction: false
+  SplitEmptyRecord: false
+  SplitEmptyNamespace: false
+
+# 不把 else / catch 放到新的一行
+AllowShortBlocksOnASingleLine: Never
+
+# ---- 控制语句和单行规则 ----
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+AllowShortCaseLabelsOnASingleLine: false
+AllowShortFunctionsOnASingleLine: InlineOnly
+
+# 是否自动为控制语句添加大括号
+InsertBraces: true
+
+# ---- 对齐策略（减少 diff）----
+AlignAfterOpenBracket: Align
+AlignOperands: false
+AlignConsecutiveAssignments: None
+AlignConsecutiveDeclarations: None
+AlignConsecutiveMacros: None
+AlignTrailingComments: true
+
+# ---- 空格规则 ----
+SpaceBeforeParens: ControlStatements
+SpacesInParentheses: false
+SpacesInSquareBrackets: false
+SpaceInEmptyParentheses: false
+
+# 指针 / 引用风格，例如 "int* p"
+PointerAlignment: Left
+ReferenceAlignment: Left
+
+# ---- 换行 / 自动换行策略 ----
+BreakConstructorInitializers: BeforeComma
+ConstructorInitializerIndentWidth: 4
+
+# 尽量不要拆分长字符串（例如日志字符串）
+BreakStringLiterals: false
+
+# 函数调用参数排版
+BinPackArguments: true
+BinPackParameters: true
+
+# 模板声明换行策略
+AlwaysBreakTemplateDeclarations: Yes
+
+# ---- switch / case 格式 ----
+IndentCaseLabels: true
+IndentCaseBlocks: false
+
+# ---- 预处理器 / 宏 ----
+IndentPPDirectives: None
+MacroBlockBegin: ""
+MacroBlockEnd: ""
+
+# ---- namespace ----
+NamespaceIndentation: None
+FixNamespaceComments: true
+
+# ---- 空行规则 ----
+MaxEmptyLinesToKeep: 2
+
+# ---- 其他规则 ----
+KeepEmptyLinesAtTheStartOfBlocks: false
+Cpp11BracedListStyle: true

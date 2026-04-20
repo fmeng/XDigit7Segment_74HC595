@@ -1,0 +1,5 @@
+.pio
+.idea
+.vscode
+.DS_Store
+src/main*
